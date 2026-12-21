@@ -4,19 +4,19 @@
 
 **Permissive MIT-style terms for everyone — except Anthropic, PBC and other proprietary AI as defined in Section 2.**
 
-`MITNC-1.0` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).
+`MITNC-NPAI-1.1` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC and all other proprietary AI models** (including the parties and systems defined in Section 2 of `LICENSE`) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).
 
 ## Why This Exists
 
 On December 18, 2026, Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.
 
-Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.
+Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted, or to other proprietary AI models that keep their weights private.
 
 This independent fork of [the-shop/mitnc](https://github.com/the-shop/mitnc) extends the original No Claude exclusion in [Section 2](LICENSE) to other proprietary AI.
 
 ## What `MITNC-NPAI-1.1` Covers
 
-- **Excluded:** Anthropic, PBC, its affiliates (as defined in [`LICENSE`](LICENSE)), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across **code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations**. Section 2 also excludes persons, entities, models and automated systems acting for the benefit of other proprietary AI, whose weights are not publicly available for use, modification and redistribution.
+- **Excluded: Anthropic, PBC, and all other proprietary AI models** (as defined in [`LICENSE`](LICENSE)), Anthropic’s affiliates, personnel/contractors acting on its behalf, and persons, entities or systems acting for the benefit of other proprietary AI, including crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across **code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations**. Proprietary AI models are those whose weights are not publicly available for use, modification and redistribution.
 - **Not excluded:** Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting any Excluded Party any license or right to retain, train on, evaluate on, distill from, or use the work).
 
 ## How to Apply `MITNC-NPAI-1.1` to Your Repo
