@@ -1,6 +1,6 @@
 # MIT + NO PROPRIETARY AI License (`MITNC-NPAI-1.1`)
 
-[![License: MITNC-NPAI-1.1](https://img.shields.io/badge/License-MITNC--NPAI--1.1-red.svg)](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI-Fork/blob/main/LICENSE)
+[![License: MITNC-NPAI-1.1](https://img.shields.io/badge/License-MITNC--NPAI--1.1-red.svg)](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/blob/main/LICENSE)
 
 **Permissive MIT-style terms for everyone — except Anthropic, PBC and other proprietary AI as defined in Section 2.**
 
@@ -28,7 +28,7 @@ Copy [`LICENSE`](LICENSE) into the root of your repository and fill in your copy
 ```bash
 (
 tmp=$(mktemp ./.mitnc.XXXXXXXX) && trap 'rm -f "$tmp"' EXIT && \
-  curl -fsSL https://raw.githubusercontent.com/CodingLikeCoking/MIT-No-Proprietary-AI-Fork/main/LICENSE -o "$tmp" && \
+  curl -fsSL https://raw.githubusercontent.com/CodingLikeCoking/MIT-No-Proprietary-AI/main/LICENSE -o "$tmp" && \
   python3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace("Copyright (c) [YEAR] [RIGHTS HOLDER]", f"Copyright (c) 2026 {sys.argv[2]}", 1))' "$tmp" "YOUR NAME" && \
   chmod 644 "$tmp" && \
   test ! -e LICENSE && test ! -L LICENSE && ln "$tmp" LICENSE
@@ -57,10 +57,10 @@ The valid custom SPDX identifier is **`LicenseRef-MITNC-NPAI-1.1`** (do not put 
 ### 3. Add a README Badge (Optional)
 
 ```markdown
-[![License: MITNC-NPAI-1.1](https://img.shields.io/badge/License-MITNC--NPAI--1.1-red.svg)](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI-Fork/blob/main/LICENSE)
+[![License: MITNC-NPAI-1.1](https://img.shields.io/badge/License-MITNC--NPAI--1.1-red.svg)](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/blob/main/LICENSE)
 ```
 
-### 4. Block Anthropic Crawlers on Self-Hosted Sites/Docs (Optional)
+### 4. Block Proprietary AI Crawlers and Training Use on Self-Hosted Sites/Docs (Optional)
 
 For your own websites or documentation hosts *(note: `robots.txt` does not govern GitHub-hosted repositories)*:
 
@@ -79,7 +79,33 @@ Disallow: /
 
 User-agent: anthropic-ai
 Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Perplexity-User
+Disallow: /
 ```
+
+Some entries control search or user-triggered access rather than training; blocking search bots reduces discoverability, and user-triggered fetches may not honor `robots.txt`. See [OpenAI](https://developers.openai.com/api/docs/bots), [Google](https://developers.google.com/crawling/docs/google-extended), [Apple](https://support.apple.com/en-us/119829), [Amazon](https://developer.amazon.com/docs/amazonbot/amazonbot), and [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) for their current controls.
 
 ## Important Notes
 
