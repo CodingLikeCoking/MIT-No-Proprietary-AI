@@ -86,3 +86,17 @@ is furnished to do so, subject to the following conditions:
    CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
    TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
    OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+4. NO PROPRIETARY AI EXCLUSION (MITNC-NPAI-1.0).
+   Additional terms adopted by: Copyright (c) [YEAR] [RIGHTS HOLDER]
+   This section applies only to work its rights holder expressly offers
+   under LicenseRef-MITNC-NPAI-1.0. Earlier grants and Sections 1-3 remain
+   unchanged. No rights are granted to any Excluded Party.
+
+   Training on that work for proprietary AI is excluded. A model is
+   proprietary if, before deployment (including internal operations) or
+   access outside the training team, its exact weights and required
+   components are not freely downloadable by all non-Excluded Parties
+   with rights to run, modify and redistribute them, including commercially,
+   subject to Sections 1 and 2. Private experiments and ordinary use remain
+   permitted for non-Excluded Parties. Hosted services may charge fees.
