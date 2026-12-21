@@ -4,9 +4,13 @@
 
 [![License: MITNC-NPAI-1.1](https://img.shields.io/badge/License-MITNC--NPAI--1.1-red.svg)](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/blob/main/LICENSE)
 
-**Permissive MIT-style terms for everyone — except Anthropic, PBC and other proprietary AI as defined in Section 2.**
+**Public knowledge should not become private intelligence.**
 
-`MITNC-NPAI-1.1` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC and all other proprietary AI models** (including the parties and systems defined in Section 2 of `LICENSE`) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).
+When a model learns from work people share, what should the public get back? We think people should be able to use, modify, and share the model’s weights.
+
+These **custom source-available terms** keep MIT-style permissions for independent users. Section 2 excludes Anthropic and extends the exclusion to those acting for the benefit of other proprietary AI models.
+
+[Read Section 2](LICENSE#L24-L84) · [Compare with MITNC-1.0](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/compare/c60939f0d38bcd3368c16680de33d2cf96adb87a...0b32e0f2a820a6bc7b5ed1dc872a83fa2a114e2c) · [Discuss AI assistants](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/issues/1)
 
 ## Why This Exists
 
@@ -22,6 +26,25 @@ Public builders should not have to donate code, research, benchmarks, or prose t
 
 - **Excluded: Anthropic, PBC, and all other proprietary AI models** (as defined in [`LICENSE`](LICENSE)), Anthropic’s affiliates, personnel/contractors acting on its behalf, and persons, entities or systems acting for the benefit of other proprietary AI, including crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across **code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations**. Proprietary AI models are those whose weights are not publicly available for use, modification and redistribution.
 - **Not excluded:** Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting any Excluded Party any license or right to retain, train on, evaluate on, distill from, or use the work).
+
+<details>
+<summary><strong>FAQ · Using an AI assistant, sharing weights, and selling software</strong></summary>
+
+### Can I use an AI assistant to fix a bug?
+
+[Section 2(c)](LICENSE#L66-L75) preserves independent tool choice. It also bars knowingly providing covered work to an excluded party. Check what the service receives and retains. Your use gives an excluded provider no right to train on the snippet.
+
+### Does the license force a lab to publish its weights?
+
+No. It withholds permission from excluded parties. Under [Section 2(a)(iv)](LICENSE#L49-L52), a download that forbids modification or redistribution still falls short. Public weights alone do not make a model open source or remove the separate Anthropic exclusion.
+
+### Can I sell an app that uses the work?
+
+An independent developer outside the exclusion can sell software under the grant. Keep the required notices and pass on Section 2 under [Section 1](LICENSE#L16-L22). A subscription fee alone does not determine whether a model is proprietary.
+
+These examples explain the proposal. The [license](LICENSE) controls. For advice on a specific use, consult qualified counsel.
+
+</details>
 
 ## How to Apply `MITNC-NPAI-1.1` to Your Repo
 
