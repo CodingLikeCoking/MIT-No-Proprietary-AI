@@ -2,7 +2,7 @@
 
 [![License: MITNC-NPAI-1.1](https://img.shields.io/badge/License-MITNC--NPAI--1.1-red.svg)](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/blob/main/LICENSE)
 
-**MIT-style permissions with a [Section 2](LICENSE#L24-L84) exclusion for anyone acting to benefit a proprietary AI model.**
+**MIT-style permissions with [exclusions for all proprietary AI, including Claude](LICENSE#L24-L52).**
 
 ## Why This Exists
 
@@ -10,8 +10,10 @@
 
 ## What `MITNC-NPAI-1.1` Covers
 
-- **Excluded** — Anyone or any system acting for the benefit of a model whose weights are not publicly available for use, modification, and redistribution. [Section 2(a)](LICENSE#L33-L52) also retains the original Anthropic exclusion.
-- **Not excluded** — Independent users can choose their tools and use, modify, distribute, or sell the work under these terms. [Section 2(c)](LICENSE#L66-L75) bars knowingly providing it to excluded parties.
+[Section 2](LICENSE#L24-L84) covers code, research, prose, datasets, and more. It reserves rights against excluded parties for all uses, including text and data mining, training, and evaluation.
+
+- **Excluded** — Anthropic, its affiliates, and the people and systems specified in [Section 2(a)(i)–(iii)](LICENSE#L33-L48), including Claude. [Section 2(a)(iv)](LICENSE#L49-L52) also covers anyone or any system acting to benefit another AI model whose weights are not publicly available for use, modification, and redistribution.
+- **Not excluded** — Independent users may choose their tools and use, modify, distribute, or sell the work under these terms. [Section 2(c)](LICENSE#L66-L75) bars knowingly providing it to excluded parties and grants them no rights.
 
 ## How to Apply `MITNC-NPAI-1.1` to Your Repo
 
@@ -76,9 +78,9 @@ This list is not exhaustive. These rules rely on cooperation, cannot enforce the
 
 ## Important Notes
 
-- This custom **source-available** license differs from the MIT License and is not [OSI-approved](https://opensource.org/osd). It withholds permission from excluded parties without compelling anyone to publish weights.
-- Apply it only where you have the rights. Preserve third-party notices and earlier grants.
-- This is not legal advice. Consult qualified counsel before adopting.
+- **Source-available, not OSI Open Source or FSF Free Software.** `MITNC-NPAI-1.1` excludes specific parties, which conflicts with [Open Source Definition §5](https://opensource.org/osd) and the [FSF’s free software criteria](https://www.fsf.org/about/what-is-free-software). This custom license differs from MIT and is not OSI-approved. GitHub’s API reports `Other` for this repository.
+- **Third-party and upstream code.** Apply these terms only if you hold the copyright or have permission to relicense the work. Preserve existing grants, license terms, and notices, including MIT, Apache-2.0, BSD, and GPL notices in dependencies and forks.
+- **Not legal advice.** These terms are provided as-is. They do not compel anyone to publish weights. Consult qualified counsel in your jurisdiction before adopting them.
 
 ## License
 
