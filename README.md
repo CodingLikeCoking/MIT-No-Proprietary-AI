@@ -1,56 +1,25 @@
 # MIT + NO PROPRIETARY AI License (`MITNC-NPAI-1.1`)
 
-> Based on [MIT + NO CLAUDE (MITNC-1.0)](https://github.com/the-shop/mitnc) by The Shop. This independently maintained derivative extends the original exclusion to other proprietary AI models. No upstream endorsement is implied.
-
 [![License: MITNC-NPAI-1.1](https://img.shields.io/badge/License-MITNC--NPAI--1.1-red.svg)](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/blob/main/LICENSE)
 
-**Public knowledge should not become private intelligence.**
-
-When a model learns from work people share, what should the public get back? We think people should be able to use, modify, and share the model’s weights.
-
-These **custom source-available terms** keep MIT-style permissions for independent users. Section 2 excludes Anthropic and extends the exclusion to those acting for the benefit of other proprietary AI models.
-
-[Read Section 2](LICENSE#L24-L84) · [Compare with MITNC-1.0](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/compare/c60939f0d38bcd3368c16680de33d2cf96adb87a...0b32e0f2a820a6bc7b5ed1dc872a83fa2a114e2c) · [Discuss AI assistants](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/issues/1)
+**MIT-style permissions with a [Section 2](LICENSE#L24-L84) exclusion for Anthropic and other proprietary AI.**
 
 ## Why This Exists
 
-On December 18, 2026, Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.
+**Equal Access to Intelligence.** When AI learns from work people share, we believe everyone should be able to use, modify, and share the resulting model weights.
 
-Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted, or to other proprietary AI models that keep their weights private.
-
-**What changed from [MITNC-1.0](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)**
-
-[Section 2(a)(iv)](LICENSE#L49-L52) adds parties and systems acting for the benefit of other proprietary AI models. [Section 2(c)](LICENSE#L66-L75) extends the same limits to those parties while preserving independent use of tools. The original Anthropic exclusion remains in place.
+The Shop’s [MITNC-1.0](https://github.com/the-shop/mitnc) responded to [Anthropic’s limits on LLM pretraining research](https://www.anthropic.com/news/expanding-safeguards-ai-research). This independent adaptation extends the exclusion beyond one company. [Compare the changes](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/compare/c60939f0d38bcd3368c16680de33d2cf96adb87a...main).
 
 ## What `MITNC-NPAI-1.1` Covers
 
-- **Excluded: Anthropic, PBC, and all other proprietary AI models** (as defined in [`LICENSE`](LICENSE)), Anthropic’s affiliates, personnel/contractors acting on its behalf, and persons, entities or systems acting for the benefit of other proprietary AI, including crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across **code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations**. Proprietary AI models are those whose weights are not publicly available for use, modification and redistribution.
-- **Not excluded:** Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting any Excluded Party any license or right to retain, train on, evaluate on, distill from, or use the work).
-
-<details>
-<summary><strong>FAQ · Using an AI assistant, sharing weights, and selling software</strong></summary>
-
-### Can I use an AI assistant to fix a bug?
-
-[Section 2(c)](LICENSE#L66-L75) preserves independent tool choice. It also bars knowingly providing covered work to an excluded party. Check what the service receives and retains. Your use gives an excluded provider no right to train on the snippet.
-
-### Does the license force a lab to publish its weights?
-
-No. It withholds permission from excluded parties. Under [Section 2(a)(iv)](LICENSE#L49-L52), a download that forbids modification or redistribution still falls short. Public weights alone do not make a model open source or remove the separate Anthropic exclusion.
-
-### Can I sell an app that uses the work?
-
-An independent developer outside the exclusion can sell software under the grant. Keep the required notices and pass on Section 2 under [Section 1](LICENSE#L16-L22). A subscription fee alone does not determine whether a model is proprietary.
-
-These examples explain the proposal. The [license](LICENSE) controls. For advice on a specific use, consult qualified counsel.
-
-</details>
+- **Excluded** — Anthropic, its affiliates and the parties and systems specified in [Section 2(a)](LICENSE#L33-L52). This includes those acting for the benefit of other models whose weights are not publicly available for use, modification, and redistribution.
+- **Not excluded** — Independent users can choose their tools and use, modify, distribute, or sell the work under these terms. [Section 2(c)](LICENSE#L66-L75) bars knowingly providing it to excluded parties.
 
 ## How to Apply `MITNC-NPAI-1.1` to Your Repo
 
 ### 1. Add `LICENSE`
 
-Copy [`LICENSE`](LICENSE) into the root of your repository and fill in your copyright line. Keep The Shop’s original copyright and the original No Claude exclusion intact.
+Keep The Shop’s copyright and Section 2 intact. Replace `YOUR NAME` below. The command creates [`LICENSE`](LICENSE) only if it does not already exist.
 
 ```bash
 (
@@ -64,7 +33,7 @@ tmp=$(mktemp ./.mitnc.XXXXXXXX) && trap 'rm -f "$tmp"' EXIT && \
 
 ### 2. Update Package Metadata
 
-The valid custom SPDX identifier is **`LicenseRef-MITNC-NPAI-1.1`** (do not put bare `MITNC-NPAI-1.1` in fields that validate SPDX expressions):
+Use `LicenseRef-MITNC-NPAI-1.1` where custom SPDX expressions are supported.
 
 - **`package.json` (npm / Node / TypeScript):**
   ```json
@@ -87,9 +56,9 @@ The valid custom SPDX identifier is **`LicenseRef-MITNC-NPAI-1.1`** (do not put 
 [![License: MITNC-NPAI-1.1](https://img.shields.io/badge/License-MITNC--NPAI--1.1-red.svg)](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/blob/main/LICENSE)
 ```
 
-### 4. Block Proprietary AI Crawlers and Training Use on Self-Hosted Sites/Docs (Optional)
+### 4. Limit Anthropic Crawlers on Self-Hosted Sites (Optional)
 
-For your own websites or documentation hosts *(note: `robots.txt` does not govern GitHub-hosted repositories)*:
+This sample `robots.txt` can also affect search and user requests. Crawlers may ignore it. It has no effect on GitHub-hosted repositories.
 
 ```text
 User-agent: ClaudeBot
@@ -106,43 +75,17 @@ Disallow: /
 
 User-agent: anthropic-ai
 Disallow: /
-
-User-agent: GPTBot
-Disallow: /
-
-User-agent: OAI-SearchBot
-Disallow: /
-
-User-agent: ChatGPT-User
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: Amazonbot
-Disallow: /
-
-User-agent: PerplexityBot
-Disallow: /
-
-User-agent: Perplexity-User
-Disallow: /
 ```
-
-Some entries control search or user-triggered access rather than training; blocking search bots reduces discoverability, and user-triggered fetches may not honor `robots.txt`. See [OpenAI](https://developers.openai.com/api/docs/bots), [Google](https://developers.google.com/crawling/docs/google-extended), [Apple](https://support.apple.com/en-us/119829), [Amazon](https://developer.amazon.com/docs/amazonbot/amazonbot), and [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) for their current controls.
 
 ## Important Notes
 
-- **Source-available, not OSI Open Source or FSF Free Software:** Because the [Open Source Definition](https://opensource.org/osd) forbids restrictions targeting specific persons or organizations (OSD §5), `MITNC-NPAI-1.1` is a **source-available** license derived from MIT. GitHub will display it as `Other` / custom license.
-- **Third-party & upstream code:** Only apply `MITNC-NPAI-1.1` to work where you hold copyright or have permission to relicense. Never strip upstream MIT, Apache-2.0, BSD, or GPL notices from third-party dependencies or forks.
-- **Not legal advice:** `MITNC-NPAI-1.1` is provided as-is without legal representation. Consult qualified counsel if you require formal legal advice for your jurisdiction.
+- This custom **source-available** license differs from the MIT License and is not [OSI-approved](https://opensource.org/osd). It withholds permission from excluded parties without compelling anyone to publish weights.
+- Apply it only where you have the rights. Preserve third-party notices and earlier grants.
+- This is not legal advice. Consult qualified counsel before adopting.
 
 ## License
 
-The expanded [MITNC-NPAI-1.1 terms](LICENSE) apply only where expressly adopted by the rights holder. Earlier grants remain unchanged.
+[MITNC-NPAI-1.1](LICENSE) is based on [MIT + NO CLAUDE (MITNC-1.0)](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE) by The Shop. No upstream endorsement is implied.
 
 <details>
 <summary>Original MITNC-1.0 copyright notice and license by The Shop (verbatim)</summary>
