@@ -2,17 +2,15 @@
 
 [![License: MITNC-NPAI-1.1](https://img.shields.io/badge/License-MITNC--NPAI--1.1-red.svg)](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/blob/main/LICENSE)
 
-**MIT-style permissions with a [Section 2](LICENSE#L24-L84) exclusion for Anthropic and other proprietary AI.**
+**MIT-style permissions with a [Section 2](LICENSE#L24-L84) exclusion for anyone acting to benefit a proprietary AI model.**
 
 ## Why This Exists
 
-**Equal Access to Intelligence.** When AI learns from work people share, we believe everyone should be able to use, modify, and share the resulting model weights.
-
-The Shop’s [MITNC-1.0](https://github.com/the-shop/mitnc) responded to [Anthropic’s limits on LLM pretraining research](https://www.anthropic.com/news/expanding-safeguards-ai-research). This independent adaptation extends the exclusion beyond one company. [Compare the changes](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/compare/c60939f0d38bcd3368c16680de33d2cf96adb87a...main).
+**Equal Access to Intelligence.** When AI learns from publicly shared knowledge, we believe everyone should be able to use, modify, and redistribute the resulting model weights, regardless of who built the model.
 
 ## What `MITNC-NPAI-1.1` Covers
 
-- **Excluded** — Anthropic, its affiliates and the parties and systems specified in [Section 2(a)](LICENSE#L33-L52). This includes those acting for the benefit of other models whose weights are not publicly available for use, modification, and redistribution.
+- **Excluded** — Anyone or any system acting for the benefit of a model whose weights are not publicly available for use, modification, and redistribution. [Section 2(a)](LICENSE#L33-L52) also retains the original Anthropic exclusion.
 - **Not excluded** — Independent users can choose their tools and use, modify, distribute, or sell the work under these terms. [Section 2(c)](LICENSE#L66-L75) bars knowingly providing it to excluded parties.
 
 ## How to Apply `MITNC-NPAI-1.1` to Your Repo
@@ -56,26 +54,25 @@ Use `LicenseRef-MITNC-NPAI-1.1` where custom SPDX expressions are supported.
 [![License: MITNC-NPAI-1.1](https://img.shields.io/badge/License-MITNC--NPAI--1.1-red.svg)](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/blob/main/LICENSE)
 ```
 
-### 4. Limit Anthropic Crawlers on Self-Hosted Sites (Optional)
+### 4. Limit Proprietary AI Crawlers on Self-Hosted Sites (Optional)
 
-This sample `robots.txt` can also affect search and user requests. Crawlers may ignore it. It has no effect on GitHub-hosted repositories.
+These `robots.txt` examples signal training opt-outs for [OpenAI](https://developers.openai.com/api/docs/bots), [Apple](https://support.apple.com/en-us/119829), [Google](https://developers.google.com/crawling/docs/google-extended) and [Anthropic](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler). Search has separate controls. Google’s rule also covers some non-search grounding.
 
 ```text
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
 User-agent: ClaudeBot
 Disallow: /
-
-User-agent: Claude-Web
-Disallow: /
-
-User-agent: Claude-User
-Disallow: /
-
-User-agent: Claude-SearchBot
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
 ```
+
+This list is not exhaustive. These rules rely on cooperation, cannot enforce the license and do not control GitHub-hosted repositories.
 
 ## Important Notes
 
@@ -85,7 +82,7 @@ Disallow: /
 
 ## License
 
-[MITNC-NPAI-1.1](LICENSE) is based on [MIT + NO CLAUDE (MITNC-1.0)](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE) by The Shop. No upstream endorsement is implied.
+[MITNC-NPAI-1.1](LICENSE) is based on [MIT + NO CLAUDE (MITNC-1.0)](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE) by The Shop. [Compare the changes](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI/compare/c60939f0d38bcd3368c16680de33d2cf96adb87a...main). No upstream endorsement is implied.
 
 <details>
 <summary>Original MITNC-1.0 copyright notice and license by The Shop (verbatim)</summary>
